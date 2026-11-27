@@ -1,0 +1,30 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.2",
+    "wp": "latest"
+  },
+  "steps": [
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "Strata Global Supply Chain",
+        "blogdescription": "Enterprise B2B & Core Web Vitals Turnaround"
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "git:directory",
+        "url": "https://github.com/ShehabGamal/strata-global",
+        "ref": "HEAD",
+        "path": "wp-content/themes/strata-global"
+      },
+      "options": {
+        "activate": true,
+        "targetFolderName": "strata-global"
+      }
+    }
+  ]
+}
